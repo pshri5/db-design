@@ -1,6 +1,6 @@
 # BookMyShow Database Design Assignment
 ## Overview
-This repository includes an implementation of a MySQL database design for a ticketing platform similar to BookMyShow that allows customers to purchase movie tickets. The database architecture incorporates all entities and relationships required to model a movie ticket booking system and adheres to normalisation standards (1NF, 2NF, 3NF, and BCNF).
+This repository contains a MySQL database design implementation for a BookMyShow-like ticketing platform where users can book movie tickets. The design follows normalization principles (1NF, 2NF, 3NF, and BCNF) and includes all necessary entities and relationships to model a movie ticket booking system.
 ## Database Structure
 ### Entities and Their Attributes
 The database includes six main entities:
